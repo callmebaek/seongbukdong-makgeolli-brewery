@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "Nhà nấu makgeolli Seongbukdong",
+    "fullName": "Nhà nấu makgeolli Seongbukdong",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "9% rượu gạo brewed in Seongbuk-dong, with món Hàn"
+  },
+  "Nav": {
+    "home": "Trang chủ",
+    "makgeolli": "rượu gạo",
+    "menu": "Thực đơn",
+    "about": "Câu chuyện",
+    "visit": "Ghé quán",
+    "location": "Đường đi",
+    "gallery": "Ảnh",
+    "blog": "Bài viết",
+    "faq": "FAQ",
+    "contact": "Liên hệ",
+    "privacy": "Quyền riêng tư",
+    "language": "Ngôn ngữ",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "mainNav": "Điều hướng",
+    "mobileNav": "Menu di động",
+    "homeAria": "Nhà nấu makgeolli Seongbukdong",
+    "call": "Gọi",
+    "makgeolliShort": "rượu gạo",
+    "menuBoard": "Thực đơn"
+  },
+  "Meta": {
+    "title": "Nhà nấu makgeolli Seongbukdong | Rượu gạo Hàn Quốc và kim chi hầm ở Seongbuk-dong, Seoul",
+    "description": "Nhà nấu makgeolli và nhà hàng Hàn Quốc ở Seongbuk-dong, đi bộ 11 phút từ ga Đại học Hansung lối ra 5. Rượu gạo 9% không aspartame, kim chi hầm và thịt heo xào cay. Mở cửa mỗi ngày 11:00–22:00.",
+    "ogTitle": "Nhà nấu makgeolli Seongbukdong — rượu gạo Hàn Quốc 9% và món Hàn ở Seoul",
+    "ogDescription": "64 Seongbuk-ro, Seoul. Rượu gạo 9%, kim chi hầm và thịt heo xào cay. Mỗi ngày 11:00–22:00 (nghỉ 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "Xem thực đơn",
+    "viewMakgeolli": "Rượu gạo 9%",
+    "directions": "Đường đi",
+    "callStore": "Gọi quán",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "Đọc tiếp",
+    "backToList": "Về danh sách",
+    "skip": "Tới nội dung",
+    "playSlides": "Phát ảnh",
+    "pauseSlides": "Tạm dừng ảnh",
+    "mapTitle": "Nhà nấu makgeolli Seongbukdong, 64 Seongbuk-ro, Seoul",
+    "kakaoDirections": "Kakao Map",
+    "googleOpen": "Google Maps"
+  },
+  "Footer": {
+    "exploreTitle": "Khám phá",
+    "visitTitle": "Ghé quán",
+    "contactTitle": "Quán",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "Uống quá mức gây đột quỵ, suy giảm trí nhớ và sa sút trí tuệ.",
+    "copyright": "© 2026 Nhà nấu makgeolli Seongbukdong. All rights reserved.",
+    "blurb": "Nhà hàng và nhà nấu rượu tại 64 Seongbuk-ro, Seoul. Trong nhà nấu 1,8 pyeong, chúng tôi làm rượu gạo 9% không aspartame, cùng kim chi hầm, thịt heo xào cay và bulgogi giòn kiểu Eonyang.",
+    "station": "Tàu tuyến 4, ga Đại học Hansung, lối ra 5 · đi bộ 11 phút (635 m)",
+    "phoneLabel": "Điện thoại",
+    "safetyLabel": "Số an toàn",
+    "houseOnly": "Rượu Seongbukdong chỉ uống và mua mang về tại quán này."
+  },
+  "Hours": {
+    "openLunch": "Đang mở (bữa trưa)",
+    "openLunchWeekday": "Trưa ngày thường: suất cho 1 người và một ly rượu gạo 9% miễn phí nếu bạn hỏi · nghỉ lúc 15:00",
+    "openLunchWeekend": "Buổi trưa vẫn gọi được mọi món · nghỉ lúc 15:00",
+    "breakBadge": "Nghỉ (15:00–17:00)",
+    "breakDetail": "Bữa tối mở lại lúc 17:00.",
+    "openDinner": "Đang mở (bữa tối)",
+    "openDinnerDetail": "Gọi món cuối 21:00 · đóng 22:00",
+    "lastBadge": "Đã qua giờ gọi món cuối (21:00)",
+    "lastDetail": "Đóng cửa lúc 22:00. Mai mở lúc 11:00.",
+    "closed": "Đã đóng",
+    "closedDetail": "Mở cửa mỗi ngày lúc 11:00 (nghỉ 15:00–17:00).",
+    "dailyLine": "{open}–{close}",
+    "breakLine": "{start}–{end} · {last}"
+  }
+}

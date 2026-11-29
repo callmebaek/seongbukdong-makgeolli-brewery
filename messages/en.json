@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "Seongbukdong Makgeolli Brewery",
+    "fullName": "Taekdaeri-ne Seongbukdong Makgeolli Brewery",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "9% makgeolli brewed in a 1.8-pyeong brewery in Seongbuk-dong, with Korean food"
+  },
+  "Nav": {
+    "home": "Home",
+    "makgeolli": "Makgeolli",
+    "menu": "Menu",
+    "about": "Our Story",
+    "visit": "Visit",
+    "location": "Directions",
+    "gallery": "Gallery",
+    "blog": "Journal",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "language": "Language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main",
+    "mobileNav": "Mobile menu",
+    "homeAria": "Seongbukdong Makgeolli Brewery home",
+    "call": "Call",
+    "makgeolliShort": "Makgeolli",
+    "menuBoard": "Menu"
+  },
+  "Meta": {
+    "title": "Seongbukdong Makgeolli Brewery | Korean Rice Wine & Kimchi Jjim in Seongbuk-dong, Seoul",
+    "description": "A 1.8-pyeong makgeolli brewery and Korean restaurant in Seongbuk-dong, an 11-minute walk from Hansung University Station Exit 5. House-brewed 9% makgeolli with no aspartame, kimchi jjim, spicy pork, and Eonyang crispy bulgogi. Open daily 11:00–22:00.",
+    "ogTitle": "Seongbukdong Makgeolli Brewery — 9% Korean rice wine and Korean food in Seoul",
+    "ogDescription": "64 Seongbuk-ro, Seongbuk-gu, Seoul. House-brewed 9% makgeolli, kimchi jjim and spicy pork. Daily 11:00–22:00 (break 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "See the full menu",
+    "viewMakgeolli": "About our 9% makgeolli",
+    "directions": "Directions",
+    "callStore": "Call the restaurant",
+    "naverPlace": "Naver Place",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "Read more",
+    "backToList": "Back to the list",
+    "skip": "Skip to content",
+    "playSlides": "Play the photo slideshow",
+    "pauseSlides": "Pause the photo slideshow",
+    "mapTitle": "Map of Seongbukdong Makgeolli Brewery, 64 Seongbuk-ro, Seongbuk-gu, Seoul",
+    "kakaoDirections": "Directions on Kakao Map",
+    "googleOpen": "Open in Google Maps"
+  },
+  "Footer": {
+    "exploreTitle": "Explore",
+    "visitTitle": "Visit",
+    "contactTitle": "The restaurant",
+    "hoursLabel": "Daily 11:00–22:00 (break 15:00–17:00 · last order 21:00)",
+    "drinkWarning": "Excessive drinking causes stroke, memory loss, and dementia.",
+    "copyright": "© 2026 Seongbukdong Makgeolli Brewery. All rights reserved.",
+    "blurb": "A restaurant and brewery at 64 Seongbuk-ro, Seongbuk-gu, Seoul. In a 1.8-pyeong brewery we make 9% makgeolli with no aspartame, and serve kimchi jjim, spicy pork, and Eonyang crispy bulgogi.",
+    "station": "Line 4 Hansung University Station, Exit 5 · 11-minute walk (635 m)",
+    "phoneLabel": "Phone",
+    "safetyLabel": "Safe number",
+    "houseOnly": "Seongbukdong Makgeolli is poured and bottled for takeaway only at this restaurant."
+  },
+  "Hours": {
+    "openLunch": "Open now (lunch)",
+    "openLunchWeekday": "Weekday lunch sets for one, and a free glass of 9% makgeolli if you ask · break starts at 15:00",
+    "openLunchWeekend": "The full food menu is available at lunch · break starts at 15:00",
+    "breakBadge": "Break (15:00–17:00)",
+    "breakDetail": "Dinner service starts again at 5 p.m.",
+    "openDinner": "Open now (dinner)",
+    "openDinnerDetail": "Last order 21:00 · close 22:00",
+    "lastBadge": "Last order has passed (21:00)",
+    "lastDetail": "We close at 10 p.m. · we open again tomorrow at 11 a.m.",
+    "closed": "Closed",
+    "closedDetail": "We open every day at 11:00 (break 15:00–17:00).",
+    "dailyLine": "Daily {open}–{close}",
+    "breakLine": "Break {start}–{end} · last order {last}"
+  }
+}

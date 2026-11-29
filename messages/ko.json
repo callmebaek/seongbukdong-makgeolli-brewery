@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "성북동양조장",
+    "fullName": "택대리네 성북동양조장",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "성북동 1.8평 양조장에서 직접 빚은 9도 막걸리와 한식"
+  },
+  "Nav": {
+    "home": "홈",
+    "makgeolli": "성북동막걸리",
+    "menu": "메뉴",
+    "about": "양조장 이야기",
+    "visit": "방문 안내",
+    "location": "오시는 길",
+    "gallery": "갤러리",
+    "blog": "블로그",
+    "faq": "FAQ",
+    "contact": "문의",
+    "privacy": "개인정보처리방침",
+    "language": "언어",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "mainNav": "주 메뉴",
+    "mobileNav": "모바일 메뉴",
+    "homeAria": "성북동양조장 홈",
+    "call": "전화",
+    "makgeolliShort": "막걸리",
+    "menuBoard": "메뉴판"
+  },
+  "Meta": {
+    "title": "성북동양조장 | 성북동맛집 · 1.8평 양조장 9도 막걸리 · 김치찜 · 제육볶음",
+    "description": "서울 성북동, 한성대입구역 5번 출구 도보 11분 거리의 성북동양조장. 아스파탐 없는 9도 성북동막걸리와 김치찜, 제육볶음, 언양식 바싹 불고기, 백골뱅이. 1인 1메뉴 셀프바 밥·반찬 무제한, 매일 11:00–22:00.",
+    "ogTitle": "성북동양조장 — 성북동 1.8평 양조장 9도 막걸리와 한식",
+    "ogDescription": "서울 성북구 성북로 64. 1.8평 양조장에서 직접 빚은 9도 성북동막걸리와 김치찜·제육볶음·언양식 바싹 불고기. 매일 11:00–22:00 (브레이크타임 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "전체 메뉴 보기",
+    "viewMakgeolli": "성북동막걸리 자세히 보기",
+    "directions": "오시는 길",
+    "callStore": "전화 문의",
+    "naverPlace": "네이버 플레이스",
+    "kakaoMap": "카카오맵",
+    "googleMaps": "구글 지도",
+    "readMore": "자세히 보기",
+    "backToList": "목록으로 돌아가기",
+    "skip": "본문으로 건너뛰기",
+    "playSlides": "사진 넘김 재생",
+    "pauseSlides": "사진 넘김 일시정지",
+    "mapTitle": "성북동양조장 위치 지도 (서울 성북구 성북로 64)",
+    "kakaoDirections": "카카오맵 길찾기",
+    "googleOpen": "구글 지도 열기"
+  },
+  "Footer": {
+    "exploreTitle": "둘러보기",
+    "visitTitle": "이용 안내",
+    "contactTitle": "매장 정보",
+    "hoursLabel": "매일 11:00–22:00 (브레이크 15:00–17:00 · 라스트오더 21:00)",
+    "drinkWarning": "지나친 음주는 뇌졸중, 기억력 손상이나 치매를 유발합니다.",
+    "copyright": "© 2026 성북동양조장 (SEONGBUKDONG MAKGEOLLI BREWERY). All rights reserved.",
+    "blurb": "서울 성북구 성북로 64, 세상에서 가장 작은 1.8평 양조장에서 아스파탐 없이 직접 빚은 9도 성북동막걸리와 김치찜·제육볶음·언양식 바싹 불고기를 선보이는 식당 겸 양조장입니다.",
+    "station": "4호선 한성대입구역 5번 출구 도보 11분 (635m)",
+    "phoneLabel": "매장 전화",
+    "safetyLabel": "안심번호",
+    "houseOnly": "성북동막걸리는 성북동양조장 매장에서만 맛보고 포장하실 수 있습니다"
+  },
+  "Hours": {
+    "openLunch": "지금 영업 중 (점심)",
+    "openLunchWeekday": "평일 점심 1인 메뉴 & 요청 시 9도 막걸리 1잔 무료 · 브레이크타임 15:00 시작",
+    "openLunchWeekend": "점심에도 전 요리 메뉴 주문 가능 · 브레이크타임 15:00 시작",
+    "breakBadge": "브레이크타임 (15:00–17:00)",
+    "breakDetail": "오후 5시에 저녁 영업을 다시 시작합니다.",
+    "openDinner": "지금 영업 중 (저녁)",
+    "openDinnerDetail": "라스트오더 21:00 · 마감 22:00",
+    "lastBadge": "라스트오더 마감 (21:00)",
+    "lastDetail": "오후 10시 영업 종료 예정 · 내일 오전 11시에 다시 엽니다.",
+    "closed": "영업 종료",
+    "closedDetail": "매일 오전 11:00에 문을 엽니다 (브레이크타임 15:00–17:00).",
+    "dailyLine": "매일 {open}–{close}",
+    "breakLine": "브레이크타임 {start}–{end} · 라스트오더 {last}"
+  }
+}

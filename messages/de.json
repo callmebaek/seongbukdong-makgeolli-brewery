@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "Seongbukdong Makgeolli-Brauerei",
+    "fullName": "Seongbukdong Makgeolli-Brauerei",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "9% Makgeolli brewed in Seongbuk-dong, with koreanischem Essen"
+  },
+  "Nav": {
+    "home": "Start",
+    "makgeolli": "Makgeolli",
+    "menu": "Speisekarte",
+    "about": "Unsere Geschichte",
+    "visit": "Besuch",
+    "location": "Anfahrt",
+    "gallery": "Galerie",
+    "blog": "Journal",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "language": "Sprache",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "mainNav": "Navigation",
+    "mobileNav": "Mobiles Menü",
+    "homeAria": "Seongbukdong Makgeolli-Brauerei",
+    "call": "Anrufen",
+    "makgeolliShort": "Makgeolli",
+    "menuBoard": "Karte"
+  },
+  "Meta": {
+    "title": "Seongbukdong Makgeolli-Brauerei | Koreanischer Reiswein und Kimchi-Jjim in Seongbuk-dong, Seoul",
+    "description": "Makgeolli-Brauerei und koreanisches Restaurant in Seongbuk-dong, 11 Gehminuten vom U-Bahnhof Hansung University (Ausgang 5). Hausgebrautes 9%-Makgeolli ohne Aspartam, geschmortes Kimchi und scharfes Schweinefleisch. Täglich 11:00–22:00.",
+    "ogTitle": "Seongbukdong Makgeolli-Brauerei — 9% koreanischer Reiswein und koreanisches Essen in Seoul",
+    "ogDescription": "Seongbuk-ro 64, Seoul. Hausgebrautes 9%-Makgeolli, geschmortes Kimchi und scharfes Schweinefleisch. Täglich 11:00–22:00 (Pause 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "Speisekarte ansehen",
+    "viewMakgeolli": "Unser 9%-Makgeolli",
+    "directions": "Anfahrt",
+    "callStore": "Restaurant anrufen",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "Weiterlesen",
+    "backToList": "Zurück zur Liste",
+    "skip": "Zum Inhalt",
+    "playSlides": "Diashow abspielen",
+    "pauseSlides": "Diashow pausieren",
+    "mapTitle": "Seongbukdong Makgeolli-Brauerei, 64 Seongbuk-ro, Seoul",
+    "kakaoDirections": "Kakao Map",
+    "googleOpen": "Google Maps"
+  },
+  "Footer": {
+    "exploreTitle": "Entdecken",
+    "visitTitle": "Besuch",
+    "contactTitle": "Das Restaurant",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "Übermäßiger Alkoholkonsum verursacht Schlaganfälle, Gedächtnisverlust und Demenz.",
+    "copyright": "© 2026 Seongbukdong Makgeolli-Brauerei. All rights reserved.",
+    "blurb": "Restaurant und Brauerei in der Seongbuk-ro 64, Seoul. In einer 1,8-Pyeong-Brauerei machen wir 9%-Makgeolli ohne Aspartam, dazu geschmortes Kimchi, scharfes Schweinefleisch und knuspriges Eonyang-Bulgogi.",
+    "station": "Linie 4, Hansung University, Ausgang 5 · 11 Minuten zu Fuß (635 m)",
+    "phoneLabel": "Telefon",
+    "safetyLabel": "Sicherheitsnummer",
+    "houseOnly": "Seongbukdong-Makgeolli gibt es nur in diesem Restaurant, auch zum Mitnehmen."
+  },
+  "Hours": {
+    "openLunch": "Geöffnet (Mittag)",
+    "openLunchWeekday": "Wochentags mittags: Menü für eine Person und auf Wunsch ein Glas 9%-Makgeolli gratis · Pause ab 15:00",
+    "openLunchWeekend": "Mittags ist die ganze Speisekarte bestellbar · Pause ab 15:00",
+    "breakBadge": "Pause (15:00–17:00)",
+    "breakDetail": "Der Abendservice beginnt wieder um 17 Uhr.",
+    "openDinner": "Geöffnet (Abend)",
+    "openDinnerDetail": "Letzte Bestellung 21:00 · Schluss 22:00",
+    "lastBadge": "Letzte Bestellung vorbei (21:00)",
+    "lastDetail": "Um 22 Uhr schließen wir. Morgen wieder um 11 Uhr.",
+    "closed": "Geschlossen",
+    "closedDetail": "Wir öffnen täglich um 11:00 (Pause 15:00–17:00).",
+    "dailyLine": "{open}–{close}",
+    "breakLine": "{start}–{end} · {last}"
+  }
+}

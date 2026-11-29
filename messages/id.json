@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "Tempat Makgeolli Seongbukdong",
+    "fullName": "Tempat Makgeolli Seongbukdong",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "9% makgeolli brewed in Seongbuk-dong, with makanan Korea"
+  },
+  "Nav": {
+    "home": "Beranda",
+    "makgeolli": "makgeolli",
+    "menu": "Menu",
+    "about": "Cerita kami",
+    "visit": "Kunjungan",
+    "location": "Arah",
+    "gallery": "Galeri",
+    "blog": "Jurnal",
+    "faq": "FAQ",
+    "contact": "Kontak",
+    "privacy": "Privasi",
+    "language": "Bahasa",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "mainNav": "Navigasi",
+    "mobileNav": "Menu ponsel",
+    "homeAria": "Tempat Makgeolli Seongbukdong",
+    "call": "Telepon",
+    "makgeolliShort": "makgeolli",
+    "menuBoard": "Menu"
+  },
+  "Meta": {
+    "title": "Tempat Makgeolli Seongbukdong | Arak beras Korea dan kimchi jjim di Seongbuk-dong, Seoul",
+    "description": "Tempat pembuatan makgeolli dan restoran Korea di Seongbuk-dong, 11 menit jalan kaki dari Stasiun Universitas Hansung pintu keluar 5. Makgeolli 9% tanpa aspartam, kimchi jjim, dan daging babi pedas. Buka setiap hari 11:00–22:00.",
+    "ogTitle": "Tempat Makgeolli Seongbukdong — arak beras Korea 9% dan makanan Korea di Seoul",
+    "ogDescription": "64 Seongbuk-ro, Seoul. Makgeolli 9%, kimchi jjim, dan daging babi pedas. Setiap hari 11:00–22:00 (istirahat 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "Lihat menu",
+    "viewMakgeolli": "Makgeolli 9%",
+    "directions": "Arah",
+    "callStore": "Telepon restoran",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "Selengkapnya",
+    "backToList": "Kembali ke daftar",
+    "skip": "Lewati ke isi",
+    "playSlides": "Putar slide",
+    "pauseSlides": "Jeda slide",
+    "mapTitle": "Tempat Makgeolli Seongbukdong, 64 Seongbuk-ro, Seoul",
+    "kakaoDirections": "Kakao Map",
+    "googleOpen": "Google Maps"
+  },
+  "Footer": {
+    "exploreTitle": "Jelajah",
+    "visitTitle": "Kunjungan",
+    "contactTitle": "Restoran",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "Minum berlebihan menyebabkan stroke, gangguan daya ingat, dan demensia.",
+    "copyright": "© 2026 Tempat Makgeolli Seongbukdong. All rights reserved.",
+    "blurb": "Restoran dan tempat pembuatan di 64 Seongbuk-ro, Seoul. Di tempat seluas 1,8 pyeong kami membuat makgeolli 9% tanpa aspartam, dengan kimchi jjim, daging babi pedas, dan bulgogi garing gaya Eonyang.",
+    "station": "Jalur 4, Stasiun Universitas Hansung, pintu keluar 5 · jalan 11 menit (635 m)",
+    "phoneLabel": "Telepon",
+    "safetyLabel": "Nomor aman",
+    "houseOnly": "Makgeolli Seongbukdong hanya diminum dan dibawa pulang di restoran ini."
+  },
+  "Hours": {
+    "openLunch": "Buka (makan siang)",
+    "openLunchWeekday": "Makan siang hari kerja: menu untuk satu orang dan segelas makgeolli 9% gratis jika diminta · istirahat pukul 15:00",
+    "openLunchWeekend": "Saat makan siang semua menu makanan bisa dipesan · istirahat pukul 15:00",
+    "breakBadge": "Istirahat (15:00–17:00)",
+    "breakDetail": "Layanan makan malam mulai lagi pukul 17:00.",
+    "openDinner": "Buka (makan malam)",
+    "openDinnerDetail": "Pesanan terakhir 21:00 · tutup 22:00",
+    "lastBadge": "Pesanan terakhir lewat (21:00)",
+    "lastDetail": "Tutup pukul 22:00. Besok buka pukul 11:00.",
+    "closed": "Tutup",
+    "closedDetail": "Buka setiap hari pukul 11:00 (istirahat 15:00–17:00).",
+    "dailyLine": "{open}–{close}",
+    "breakLine": "{start}–{end} · {last}"
+  }
+}

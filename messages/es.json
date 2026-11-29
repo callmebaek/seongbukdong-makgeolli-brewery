@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "Bodega de makgeolli de Seongbukdong",
+    "fullName": "Bodega de makgeolli de Seongbukdong",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "9% makgeolli brewed in Seongbuk-dong, with comida coreana"
+  },
+  "Nav": {
+    "home": "Inicio",
+    "makgeolli": "makgeolli",
+    "menu": "Carta",
+    "about": "Nuestra historia",
+    "visit": "Visita",
+    "location": "Cómo llegar",
+    "gallery": "Galería",
+    "blog": "Diario",
+    "faq": "FAQ",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "language": "Idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "mainNav": "Navegación",
+    "mobileNav": "Menú móvil",
+    "homeAria": "Bodega de makgeolli de Seongbukdong",
+    "call": "Llamar",
+    "makgeolliShort": "makgeolli",
+    "menuBoard": "Carta"
+  },
+  "Meta": {
+    "title": "Bodega de makgeolli de Seongbukdong | Vino de arroz coreano y kimchi jjim en Seongbuk-dong, Seúl",
+    "description": "Bodega de makgeolli y restaurante coreano en Seongbuk-dong, a 11 minutos a pie de la estación Universidad Hansung (salida 5). Makgeolli de la casa al 9 % sin aspartamo, kimchi estofado y cerdo picante. Abierto todos los días 11:00–22:00.",
+    "ogTitle": "Bodega de makgeolli de Seongbukdong — vino de arroz coreano al 9 % y comida coreana en Seúl",
+    "ogDescription": "Seongbuk-ro 64, Seúl. Makgeolli de la casa al 9 %, kimchi estofado y cerdo picante. Todos los días 11:00–22:00 (pausa 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "Ver la carta",
+    "viewMakgeolli": "Nuestro makgeolli al 9%",
+    "directions": "Cómo llegar",
+    "callStore": "Llamar al restaurante",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "Leer más",
+    "backToList": "Volver a la lista",
+    "skip": "Saltar al contenido",
+    "playSlides": "Reproducir fotos",
+    "pauseSlides": "Pausar fotos",
+    "mapTitle": "Bodega de makgeolli de Seongbukdong, 64 Seongbuk-ro, Seoul",
+    "kakaoDirections": "Kakao Map",
+    "googleOpen": "Google Maps"
+  },
+  "Footer": {
+    "exploreTitle": "Explorar",
+    "visitTitle": "Visita",
+    "contactTitle": "El restaurante",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "El exceso de alcohol provoca ictus, pérdida de memoria y demencia.",
+    "copyright": "© 2026 Bodega de makgeolli de Seongbukdong. All rights reserved.",
+    "blurb": "Restaurante y bodega en Seongbuk-ro 64, Seúl. En una bodega de 1,8 pyeong elaboramos makgeolli al 9 % sin aspartamo, con kimchi estofado, cerdo picante y bulgogi crujiente de Eonyang.",
+    "station": "Línea 4, estación Universidad Hansung, salida 5 · 11 min a pie (635 m)",
+    "phoneLabel": "Teléfono",
+    "safetyLabel": "Número seguro",
+    "houseOnly": "El makgeolli de Seongbukdong solo se bebe y se lleva en este restaurante."
+  },
+  "Hours": {
+    "openLunch": "Abierto (almuerzo)",
+    "openLunchWeekday": "Almuerzo entre semana: menú para uno y, si lo pides, un vaso de makgeolli al 9 % de regalo · pausa a las 15:00",
+    "openLunchWeekend": "Al mediodía se puede pedir toda la carta · pausa a las 15:00",
+    "breakBadge": "Pausa (15:00–17:00)",
+    "breakDetail": "La cena vuelve a empezar a las 17 h.",
+    "openDinner": "Abierto (cena)",
+    "openDinnerDetail": "Último pedido 21:00 · cierre 22:00",
+    "lastBadge": "Último pedido pasado (21:00)",
+    "lastDetail": "Cerramos a las 22 h. Mañana abrimos a las 11 h.",
+    "closed": "Cerrado",
+    "closedDetail": "Abrimos todos los días a las 11:00 (pausa 15:00–17:00).",
+    "dailyLine": "{open}–{close}",
+    "breakLine": "{start}–{end} · {last}"
+  }
+}

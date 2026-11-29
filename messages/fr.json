@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "Brasserie de makgeolli de Seongbukdong",
+    "fullName": "Brasserie de makgeolli de Seongbukdong",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "9% makgeolli brewed in Seongbuk-dong, with cuisine coréenne"
+  },
+  "Nav": {
+    "home": "Accueil",
+    "makgeolli": "makgeolli",
+    "menu": "Carte",
+    "about": "Notre histoire",
+    "visit": "Venir",
+    "location": "Accès",
+    "gallery": "Galerie",
+    "blog": "Journal",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "language": "Langue",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "mainNav": "Navigation",
+    "mobileNav": "Menu mobile",
+    "homeAria": "Brasserie de makgeolli de Seongbukdong",
+    "call": "Appeler",
+    "makgeolliShort": "makgeolli",
+    "menuBoard": "Carte"
+  },
+  "Meta": {
+    "title": "Brasserie de makgeolli de Seongbukdong | Vin de riz coréen et kimchi jjim à Seongbuk-dong, Séoul",
+    "description": "Brasserie de makgeolli et restaurant coréen à Seongbuk-dong, à 11 minutes à pied de la station Université Hansung (sortie 5). Makgeolli maison à 9 % sans aspartame, kimchi braisé et porc épicé. Ouvert tous les jours 11:00–22:00.",
+    "ogTitle": "Brasserie de makgeolli de Seongbukdong — vin de riz coréen à 9 % et cuisine coréenne à Séoul",
+    "ogDescription": "64 Seongbuk-ro, Séoul. Makgeolli maison à 9 %, kimchi braisé et porc épicé. Tous les jours 11:00–22:00 (pause 15:00–17:00)."
+  },
+  "Common": {
+    "viewMenu": "Voir la carte",
+    "viewMakgeolli": "Le makgeolli à 9 %",
+    "directions": "Accès",
+    "callStore": "Appeler le restaurant",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "Lire",
+    "backToList": "Retour à la liste",
+    "skip": "Aller au contenu",
+    "playSlides": "Lire le diaporama",
+    "pauseSlides": "Pause du diaporama",
+    "mapTitle": "Brasserie de makgeolli de Seongbukdong, 64 Seongbuk-ro, Seoul",
+    "kakaoDirections": "Kakao Map",
+    "googleOpen": "Google Maps"
+  },
+  "Footer": {
+    "exploreTitle": "Explorer",
+    "visitTitle": "Venir",
+    "contactTitle": "Le restaurant",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "L'abus d'alcool provoque des AVC, des troubles de la mémoire et la démence.",
+    "copyright": "© 2026 Brasserie de makgeolli de Seongbukdong. All rights reserved.",
+    "blurb": "Restaurant et brasserie au 64 Seongbuk-ro, à Séoul. Dans une brasserie de 1,8 pyeong, nous faisons un makgeolli à 9 % sans aspartame, avec kimchi braisé, porc épicé et bulgogi croustillant d'Eonyang.",
+    "station": "Ligne 4, station Université Hansung, sortie 5 · 11 min à pied (635 m)",
+    "phoneLabel": "Téléphone",
+    "safetyLabel": "Numéro sûr",
+    "houseOnly": "Le makgeolli de Seongbukdong se boit et s'emporte uniquement dans ce restaurant."
+  },
+  "Hours": {
+    "openLunch": "Ouvert (déjeuner)",
+    "openLunchWeekday": "Le midi en semaine : menu pour une personne et, sur demande, un verre de makgeolli à 9 % offert · pause à 15:00",
+    "openLunchWeekend": "Toute la carte est disponible le midi · pause à 15:00",
+    "breakBadge": "Pause (15:00–17:00)",
+    "breakDetail": "Le service du soir reprend à 17 h.",
+    "openDinner": "Ouvert (dîner)",
+    "openDinnerDetail": "Dernière commande 21:00 · fermeture 22:00",
+    "lastBadge": "Dernière commande passée (21:00)",
+    "lastDetail": "Fermeture à 22 h. Réouverture demain à 11 h.",
+    "closed": "Fermé",
+    "closedDetail": "Nous ouvrons tous les jours à 11:00 (pause 15:00–17:00).",
+    "dailyLine": "{open}–{close}",
+    "breakLine": "{start}–{end} · {last}"
+  }
+}

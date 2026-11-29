@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "城北洞マッコリ醸造場",
+    "fullName": "城北洞マッコリ醸造場",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "城北洞の1.8坪醸造場で造る9度マッコリと韓国料理"
+  },
+  "Nav": {
+    "home": "ホーム",
+    "makgeolli": "マッコリ",
+    "menu": "メニュー",
+    "about": "醸造場の話",
+    "visit": "ご来店案内",
+    "location": "アクセス",
+    "gallery": "ギャラリー",
+    "blog": "読みもの",
+    "faq": "FAQ",
+    "contact": "お問い合わせ",
+    "privacy": "プライバシー",
+    "language": "言語",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "mainNav": "メインメニュー",
+    "mobileNav": "モバイルメニュー",
+    "homeAria": "城北洞マッコリ醸造場のホーム",
+    "call": "電話",
+    "makgeolliShort": "マッコリ",
+    "menuBoard": "メニュー"
+  },
+  "Meta": {
+    "title": "城北洞マッコリ醸造場 | ソウル城北洞のマッコリ・キムチチム・韓国料理",
+    "description": "漢城大入口駅5番出口から徒歩11分。1.8坪の醸造場でアスパルテームなしの9度マッコリを造り、キムチチム、チェユク、彦陽式プルコギを出します。毎日11:00–22:00。",
+    "ogTitle": "城北洞マッコリ醸造場 — ソウルの9度マッコリと韓国料理",
+    "ogDescription": "ソウル城北区城北路64。自家醸造9度マッコリ、キムチチム、豚コチュジャン炒め。毎日11:00–22:00（ブレイク15:00–17:00）。"
+  },
+  "Common": {
+    "viewMenu": "メニューを見る",
+    "viewMakgeolli": "9度マッコリの案内",
+    "directions": "アクセス",
+    "callStore": "店舗に電話",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "詳しく見る",
+    "backToList": "一覧へ戻る",
+    "skip": "本文へ移動",
+    "playSlides": "スライドを再生",
+    "pauseSlides": "スライドを停止",
+    "mapTitle": "城北洞マッコリ醸造場の地図（ソウル城北区城北路64）",
+    "kakaoDirections": "カカオマップで経路",
+    "googleOpen": "Googleマップで開く"
+  },
+  "Footer": {
+    "exploreTitle": "見る",
+    "visitTitle": "ご来店",
+    "contactTitle": "店舗情報",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "飲みすぎは脳卒中、記憶力の低下、認知症の原因になります。",
+    "copyright": "© 2026 城北洞マッコリ醸造場. All rights reserved.",
+    "blurb": "ソウル城北区城北路64のレストラン兼醸造場です。1.8坪の醸造場でアスパルテームを使わない9度マッコリを造り、キムチチム、チェユク、彦陽式カリカリプルコギを出しています。",
+    "station": "4号線 漢城大入口駅 5番出口から徒歩11分（635m）",
+    "phoneLabel": "電話",
+    "safetyLabel": "安心番号",
+    "houseOnly": "城北洞マッコリは当店だけで飲め、持ち帰りも当店だけです。"
+  },
+  "Hours": {
+    "openLunch": "営業中（ランチ）",
+    "openLunchWeekday": "平日ランチは1人前メニューと、希望すれば9度マッコリ1杯無料 · 15:00からブレイク",
+    "openLunchWeekend": "ランチも料理メニューはすべて注文できます · 15:00からブレイク",
+    "breakBadge": "ブレイク（15:00–17:00）",
+    "breakDetail": "夕方の営業は17時に再開します。",
+    "openDinner": "営業中（ディナー）",
+    "openDinnerDetail": "ラストオーダー 21:00 · 閉店 22:00",
+    "lastBadge": "ラストオーダー終了（21:00）",
+    "lastDetail": "22時に閉店します。明日は11時に開きます。",
+    "closed": "営業時間外",
+    "closedDetail": "毎日11:00に開きます（ブレイク 15:00–17:00）。",
+    "dailyLine": "毎日 {open}–{close}",
+    "breakLine": "ブレイク {start}–{end} · ラストオーダー {last}"
+  }
+}

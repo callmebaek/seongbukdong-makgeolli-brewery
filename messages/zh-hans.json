@@ -1,0 +1,81 @@
+{
+  "Brand": {
+    "name": "城北洞马格利酒酿造厂",
+    "fullName": "城北洞马格利酒酿造厂",
+    "enName": "SEONGBUKDONG BREWERY",
+    "tagline": "城北洞1.8坪酿造厂现酿的9度马格利酒与韩餐"
+  },
+  "Nav": {
+    "home": "首页",
+    "makgeolli": "马格利酒",
+    "menu": "菜单",
+    "about": "酿造厂故事",
+    "visit": "到店指南",
+    "location": "怎么去",
+    "gallery": "相册",
+    "blog": "文章",
+    "faq": "FAQ",
+    "contact": "联系",
+    "privacy": "隐私政策",
+    "language": "语言",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "mainNav": "主导航",
+    "mobileNav": "手机菜单",
+    "homeAria": "城北洞马格利酒酿造厂首页",
+    "call": "电话",
+    "makgeolliShort": "马格利",
+    "menuBoard": "菜单"
+  },
+  "Meta": {
+    "title": "城北洞马格利酒酿造厂 | 首尔城北洞韩国米酒、泡菜炖肉与韩餐",
+    "description": "汉城大学入口站5号出口步行11分钟。1.8坪酿造厂现酿无阿斯巴甜的9度马格利酒（韩国米酒），并供应泡菜炖肉、辣炒猪肉和彦阳香烤肉。每天11:00–22:00。",
+    "ogTitle": "城北洞马格利酒酿造厂 — 首尔9度韩国米酒与韩餐",
+    "ogDescription": "首尔城北区城北路64。现酿9度马格利酒、泡菜炖肉、辣炒猪肉。每天11:00–22:00（休息15:00–17:00）。"
+  },
+  "Common": {
+    "viewMenu": "查看全部菜单",
+    "viewMakgeolli": "了解9度马格利酒",
+    "directions": "怎么去",
+    "callStore": "致电门店",
+    "naverPlace": "Naver",
+    "kakaoMap": "Kakao Map",
+    "googleMaps": "Google Maps",
+    "readMore": "查看详情",
+    "backToList": "返回列表",
+    "skip": "跳到正文",
+    "playSlides": "播放照片",
+    "pauseSlides": "暂停照片",
+    "mapTitle": "城北洞马格利酒酿造厂地图（首尔城北区城北路64）",
+    "kakaoDirections": "Kakao地图路线",
+    "googleOpen": "在Google地图中打开"
+  },
+  "Footer": {
+    "exploreTitle": "浏览",
+    "visitTitle": "到店",
+    "contactTitle": "门店信息",
+    "hoursLabel": "11:00–22:00 (15:00–17:00 · 21:00)",
+    "drinkWarning": "过量饮酒会导致中风、记忆力减退和痴呆。",
+    "copyright": "© 2026 城北洞马格利酒酿造厂. All rights reserved.",
+    "blurb": "位于首尔城北区城北路64的韩餐厅兼酿造厂。在1.8坪酿造厂里，不用阿斯巴甜酿造9度马格利酒，并供应泡菜炖肉、辣炒猪肉和彦阳香烤肉。",
+    "station": "4号线汉城大学入口站5号出口，步行11分钟（635米）",
+    "phoneLabel": "电话",
+    "safetyLabel": "安心号码",
+    "houseOnly": "城北洞马格利酒只在本店饮用和外带。"
+  },
+  "Hours": {
+    "openLunch": "营业中（午餐）",
+    "openLunchWeekday": "工作日午餐有单人套餐，需要的话免费一杯9度马格利酒 · 15:00开始休息",
+    "openLunchWeekend": "午餐也可点全部菜品 · 15:00开始休息",
+    "breakBadge": "休息时间（15:00–17:00）",
+    "breakDetail": "晚餐营业下午5点重新开始。",
+    "openDinner": "营业中（晚餐）",
+    "openDinnerDetail": "最后点单 21:00 · 打烊 22:00",
+    "lastBadge": "已过最后点单（21:00）",
+    "lastDetail": "晚上10点结束营业，明天上午11点开门。",
+    "closed": "已打烊",
+    "closedDetail": "每天11:00开门（休息 15:00–17:00）。",
+    "dailyLine": "每天 {open}–{close}",
+    "breakLine": "休息 {start}–{end} · 最后点单 {last}"
+  }
+}

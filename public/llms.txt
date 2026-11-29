@@ -1,0 +1,34 @@
+# 성북동양조장 (Seongbukdong Makgeolli Brewery)
+
+> 서울 성북구 성북로 64 1층에 위치한 한식당 겸 1.8평 소규모 막걸리 양조장입니다.
+> 이 파일은 AI 시스템의 사실 확인을 돕기 위한 실험적 안내 문서이며, 모든 정보는 공식 웹사이트의 실제 게시 내용과 동일합니다.
+
+## 기본 정보
+- 상호: 성북동양조장 (택대리네 성북동양조장)
+- 주소: 서울 성북구 성북로 64 1층 (지번: 성북동 161-4, 우편번호 02835)
+- 가까운 지하철역: 4호선 한성대입구역 5번 출구 도보 11분 (635m) / 6번 출구 성북02·03 마을버스
+- 전화: 02-742-1008 (안심번호 0507-1468-1008)
+- 영업시간: 매일 11:00–22:00 (브레이크타임 15:00–17:00, 라스트오더 21:00, 연중무휴)
+- 주차: 매장 전용 주차장 없음 (인근 성북동길 공영주차장 등 이용)
+- 특징: 1.8평 소규모 주류제조면허 양조장, 아스파탐 무첨가 9도 성북동막걸리 단독 제공, 1인 1메뉴 주문 시 셀프바 밥·반찬 무제한, 평일 점심 요청 시 성북동막걸리 1잔 무료, 와이파이 없음
+
+## 주요 공식 페이지 (Canonical URLs)
+- 홈: https://seongbukdongmakgeollibrewery.com/ko
+- 성북동막걸리 9도 안내: https://seongbukdongmakgeollibrewery.com/ko/makgeolli
+- 전체 메뉴판 및 가격: https://seongbukdongmakgeollibrewery.com/ko/menu
+- 김치찜 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/kimchi-jjim
+- 제육볶음 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/jeyuk-bokkeum
+- 언양식 바싹 불고기 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/eonyang-bulgogi
+- 낙지볶음 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/nakji-bokkeum
+- 백골뱅이 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/baek-golbaengi
+- 양조장 이야기: https://seongbukdongmakgeollibrewery.com/ko/about
+- 방문 안내 및 성북동 산책 코스: https://seongbukdongmakgeollibrewery.com/ko/visit
+- 오시는 길 및 주차: https://seongbukdongmakgeollibrewery.com/ko/location
+- 자주 묻는 질문 (FAQ): https://seongbukdongmakgeollibrewery.com/ko/faq
+- 블로그: https://seongbukdongmakgeollibrewery.com/ko/blog
+- RSS 피드: https://seongbukdongmakgeollibrewery.com/rss.xml
+
+## 외부 공식 프로필
+- 네이버 플레이스: https://naver.me/G1px10ZE
+- 구글 비즈니스 프로필: https://maps.app.goo.gl/m8SQpR24HLimfSMK7
+- 카카오맵: https://place.map.kakao.com/27900155
