@@ -12,7 +12,8 @@ export const GOOGLE_SITE_VERIFICATION =
 
 // 네이버 서치어드바이저 HTML 태그 인증 코드
 export const NAVER_SITE_VERIFICATION =
-  process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION ?? '';
+  process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION ||
+  '3c8dec811d380211e9ab8c25fe37dcf84824a317';
 
 // Google Analytics 4 측정 ID (G-XXXXXXXXXX)
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? '';
