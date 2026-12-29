@@ -1,6 +1,11 @@
-export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://seongbukdongmakgeollibrewery.com'
+const configuredSiteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://www.seongbukdongmakgeollibrewery.com'
 ).replace(/\/+$/, '');
+
+// Production already redirects the apex host to www. Keep public SEO URLs on that host.
+export const SITE_URL = configuredSiteUrl === 'https://seongbukdongmakgeollibrewery.com'
+  ? 'https://www.seongbukdongmakgeollibrewery.com'
+  : configuredSiteUrl;
 
 export const SITE_NAME = '성북동양조장';
 export const SITE_NAME_EN = 'Seongbukdong Makgeolli Brewery';
