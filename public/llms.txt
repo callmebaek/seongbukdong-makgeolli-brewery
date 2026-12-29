@@ -13,20 +13,20 @@
 - 특징: 1.8평 소규모 주류제조면허 양조장, 아스파탐 무첨가 9도 성북동막걸리 단독 제공, 1인 1메뉴 주문 시 셀프바 밥·반찬 무제한, 평일 점심 요청 시 성북동막걸리 1잔 무료, 와이파이 없음
 
 ## 주요 공식 페이지 (Canonical URLs)
-- 홈: https://seongbukdongmakgeollibrewery.com/ko
-- 성북동막걸리 9도 안내: https://seongbukdongmakgeollibrewery.com/ko/makgeolli
-- 전체 메뉴판 및 가격: https://seongbukdongmakgeollibrewery.com/ko/menu
-- 김치찜 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/kimchi-jjim
-- 제육볶음 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/jeyuk-bokkeum
-- 언양식 바싹 불고기 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/eonyang-bulgogi
-- 낙지볶음 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/nakji-bokkeum
-- 백골뱅이 상세: https://seongbukdongmakgeollibrewery.com/ko/menu/baek-golbaengi
-- 양조장 이야기: https://seongbukdongmakgeollibrewery.com/ko/about
-- 방문 안내 및 성북동 산책 코스: https://seongbukdongmakgeollibrewery.com/ko/visit
-- 오시는 길 및 주차: https://seongbukdongmakgeollibrewery.com/ko/location
-- 자주 묻는 질문 (FAQ): https://seongbukdongmakgeollibrewery.com/ko/faq
-- 블로그: https://seongbukdongmakgeollibrewery.com/ko/blog
-- RSS 피드: https://seongbukdongmakgeollibrewery.com/rss.xml
+- 홈: https://www.seongbukdongmakgeollibrewery.com/ko
+- 성북동막걸리 9도 안내: https://www.seongbukdongmakgeollibrewery.com/ko/makgeolli
+- 전체 메뉴판 및 가격: https://www.seongbukdongmakgeollibrewery.com/ko/menu
+- 김치찜 상세: https://www.seongbukdongmakgeollibrewery.com/ko/menu/kimchi-jjim
+- 제육볶음 상세: https://www.seongbukdongmakgeollibrewery.com/ko/menu/jeyuk-bokkeum
+- 언양식 바싹 불고기 상세: https://www.seongbukdongmakgeollibrewery.com/ko/menu/eonyang-bulgogi
+- 낙지볶음 상세: https://www.seongbukdongmakgeollibrewery.com/ko/menu/nakji-bokkeum
+- 백골뱅이 상세: https://www.seongbukdongmakgeollibrewery.com/ko/menu/baek-golbaengi
+- 양조장 이야기: https://www.seongbukdongmakgeollibrewery.com/ko/about
+- 방문 안내 및 성북동 산책 코스: https://www.seongbukdongmakgeollibrewery.com/ko/visit
+- 오시는 길 및 주차: https://www.seongbukdongmakgeollibrewery.com/ko/location
+- 자주 묻는 질문 (FAQ): https://www.seongbukdongmakgeollibrewery.com/ko/faq
+- 블로그: https://www.seongbukdongmakgeollibrewery.com/ko/blog
+- RSS 피드: https://www.seongbukdongmakgeollibrewery.com/rss.xml
 
 ## 외부 공식 프로필
 - 네이버 플레이스: https://naver.me/G1px10ZE

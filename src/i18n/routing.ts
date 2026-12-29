@@ -95,4 +95,6 @@ export const routing = defineRouting({
   defaultLocale: 'ko',
   localePrefix: 'always',
   localeDetection: false,
+  // HTML metadata and sitemap own hreflang, including the localized x-default.
+  alternateLinks: false,
 });
